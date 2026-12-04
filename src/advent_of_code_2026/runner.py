@@ -1,0 +1,10 @@
+from advent_of_code_2026.day1 import day1
+
+
+def data_path(day: int) -> str:
+    return f"data/day{day}/real.txt"
+
+
+if __name__ == '__main__':
+    print(f"Answer to Day 1 Part 1: {day1.run_part1(data_path(1))}")
+    print(f"Answer to Day 1 Part 2: {day1.run_part2(data_path(1))}")
