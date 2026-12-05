@@ -3,6 +3,7 @@ import unittest
 from advent_of_code_2026.day1 import day1
 from advent_of_code_2026.day2 import day2
 from advent_of_code_2026.day3 import day3
+from advent_of_code_2026.day5 import day5
 
 class TestDay1(unittest.TestCase):
 
@@ -24,6 +25,12 @@ class TestDay1(unittest.TestCase):
 
     def test_day3_part2(self):
         self.assertEqual(day3.run_part2("data/day3/test2.txt"), 196)
+
+    def test_day5_part1(self):
+        self.assertEqual(day5.run_part1("data/day5/test.txt"), 4268)
+
+    def test_day5_part2(self):
+        self.assertEqual(day5.run_part2("data/day5/test.txt"), 35332647)
 
 if __name__ == '__main__':
     unittest.main()
