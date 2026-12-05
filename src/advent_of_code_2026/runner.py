@@ -1,5 +1,6 @@
 from advent_of_code_2026.day1 import day1
 from advent_of_code_2026.day2 import day2
+from advent_of_code_2026.day3 import day3
 
 
 def data_path(day: int) -> str:
@@ -11,3 +12,5 @@ if __name__ == '__main__':
     print(f"Answer to Day 1 Part 2: {day1.run_part2(data_path(1))}")
     print(f"Answer to Day 2 Part 1: {day2.run_part1(data_path(2))}")
     print(f"Answer to Day 2 Part 2: {day2.run_part2(data_path(2))}")
+    print(f"Answer to Day 3 Part 1: {day3.run_part1(data_path(3))}")
+    print(f"Answer to Day 3 Part 2: {day3.run_part2(data_path(3))}")
